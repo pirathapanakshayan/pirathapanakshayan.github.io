@@ -1,0 +1,32 @@
+# Akshayan (Pirathapan Akshayan)
+
+> Akshayan — full name Pirathapan Akshayan — is a freelance software developer from Jaffna, Sri Lanka. He builds desktop applications, websites, data analysis tools and databases with C#, Java, Python, React and SQL, and is learning Artificial Intelligence (main focus) and Cybersecurity.
+
+- Website: https://pirathapanakshayan.github.io/
+- GitHub: https://github.com/pirathapanakshayan
+- LinkedIn: https://www.linkedin.com/in/pirathapanakshayan
+- Contact: see the contact section of the website
+- CV: https://pirathapanakshayan.github.io/cv.pdf
+
+## Education
+- HND in Software Engineering — ESOFT UNI (Feb 2025 – Sep 2026, completed)
+- BSc (Hons) in Artificial Intelligence — Kingston University (UK) via ESOFT UNI (Feb 2027 – Feb 2028, upcoming)
+
+## Services
+- Desktop applications (C#, WinForms, SQL Server)
+- Websites and web apps (HTML, CSS, JavaScript, React, Tailwind)
+- Data analysis and automation (Python, Pandas, Matplotlib)
+- Database design (SQL, ER diagrams)
+- System design and documentation (UML)
+- AI solutions (coming soon)
+
+## Projects
+- [Dream Book Shop](https://github.com/pirathapanakshayan/Dream_Book_Shop): Python data analysis CLI with OOP, SOLID, design patterns and 22 tests
+- [ETCP Eco Tourism Cloud Platform](https://github.com/pirathapanakshayan/Eco-Tourism-Cloud-Platform): UI/UX design, 90+ Figma screens
+- [Doctor Channelling System](https://github.com/pirathapanakshayan/Doctor-Channelling-System): Java data structures & algorithms
+- [Food Hub](https://github.com/pirathapanakshayan/Food-Hub): C# WinForms + SQL Server delivery management system
+- [Kick Blast Judo](https://github.com/pirathapanakshayan/KickBlast-Judo): C# WinForms + SQL Server club management system
+- [AI Learn](https://github.com/pirathapanakshayan/Ai-learn): 23-week AI learning journey
+
+## Skills
+Java, Python, C#, SQL, JavaScript, React, HTML, CSS, Figma, Git & GitHub, OOP, SOLID, design patterns, data structures & algorithms. Learning: AI / machine learning, cybersecurity, Linux, C, Bash.

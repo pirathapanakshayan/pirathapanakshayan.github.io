@@ -12,8 +12,9 @@ function bootSeen() {
   try { return sessionStorage.getItem('booted') === '1' } catch { return false }
 }
 
-export default function App() {
-  const [booted, setBooted] = useState(bootSeen)
+// prerender: true when the page is rendered to static HTML at build time (for search engines & AI crawlers)
+export default function App({ prerender = false }) {
+  const [booted, setBooted] = useState(() => prerender || bootSeen())
   const done = useCallback(() => {
     try { sessionStorage.setItem('booted', '1') } catch { /* ignore */ }
     setBooted(true)
